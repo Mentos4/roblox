@@ -5,6 +5,8 @@ local Games = {
     ["10502841145"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/Anime%20Astral%20Simulator",
     -- Anime Dice
     ["10708913337"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/Anime%20Dice",
+    -- Anime Pixel Legends
+    ["10774764208"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/Anime%20Pixel%20Legends",
     -- Bloxfruit
     ["994732206"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/Bloxfruit",
     -- Blue Heater 2
