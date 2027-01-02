@@ -17,6 +17,8 @@ local Games = {
     ["6701277882"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/Fish%20It",
     -- Murder Mystery 2
     ["66654135"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/MurderMystery2.lua",
+    -- Murderers VS Sheriffs
+    ["7219654364"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/Murderers%20VS%20Sheriffs",
     -- Operation Z-Day
     ["10774046818"] = "https://raw.githubusercontent.com/Mentos4/roblox/refs/heads/main/Script/Operation%20Z-Day",
     -- Pet Simulator 99
